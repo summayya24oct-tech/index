@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    body {
+    text-align: center;
+    
+    }
+    nav {
+    background-color: bisque;
+    padding: 10px;
+    }
+    ul {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+    }
+    li {
+    float: left;
+    }
+    
+    a {
+    display: block;
+    padding: 8px;
+    }
+    
+    li a:hover {
+    background-color: pink;
+    }
+    ul li a {
+    text-decoration: none;
+    }
+    </style>
+    
+    <body>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <h2>interesting information</h2> <img src="C:\Users\sumayya.faizan\Downloads\tiger.jpg" />
+        <br />
+        <button onclick="index();">READ MORE!</button>
+        <p id="index-info"> </p> <img src="lion.jpg" />
+        <br />
+        <button onclick="index();">READ MORE!</button>
+        <p id="lndex-info"></p>
+    
+        <script>
+            function index() {
+                document.getElementById("index-info").innerHTML =
+                    "from index everybody knows that which work we did last time or not done"
+            }
+
+            function index() {
+                document.getELEMENTById("lndex-info").innerHTML = "index is important for us to do work"
+            }
+        </script>
+</body>
+</html>
